@@ -1,0 +1,5 @@
+# API Login Testing
+
+1. Valid credentials
+2. Invalid password
+3. Empty body
