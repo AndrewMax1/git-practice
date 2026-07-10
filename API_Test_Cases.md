@@ -4,3 +4,4 @@
 2. Invalid password
 3. Empty body
 4. SQL Injection
+5. Нові данні
