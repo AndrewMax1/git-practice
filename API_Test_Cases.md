@@ -5,3 +5,4 @@
 3. Empty body
 4. SQL Injection
 5. Нові данні
+6. Session Timeout
