@@ -6,4 +6,5 @@
 4. SQL Injection
 5. Нові данні
 6. Password with leading spaces
+7. Password with trailing spaces
 
