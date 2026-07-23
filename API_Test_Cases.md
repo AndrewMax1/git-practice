@@ -7,4 +7,4 @@
 5. Нові данні
 6. Password with leading spaces
 7. Password with trailing spaces
-8. Login with Unicode characters
+8. Login with Unicode characters ФФФ
