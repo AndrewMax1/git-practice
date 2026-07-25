@@ -8,3 +8,5 @@
 6. Password with leading spaces
 7. Password with trailing spaces
 8. Login with Unicode characters ХХХ
+9. Verify login with expired password
+10. Verify login after password reset
