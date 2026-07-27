@@ -10,3 +10,4 @@
 8. Login with Unicode characters ХХХ
 9. Verify login with expired password
 10. Verify login after password reset
+11. Verify login with empty password
